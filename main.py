@@ -41,7 +41,7 @@ class MPU_microcode_generator:
         bits = (weights_1d.ravel()> 0).astype(np.uint8)
         rem = (-len(bits))% 8
         if rem:
-            bits = np.pad(bits,(0,rem),constrant_values=0)
+            bits = np.pad(bits,(0,rem),constant_values=0)
         packed = np.packbits(bits,bitorder="big")
         return packed.tobytes()
 
@@ -67,7 +67,7 @@ class MPU_microcode_generator:
         bytes_per_block = (block_weights * self.bits_per_weight + 7) // 8
         burst_beats = max(1, (bytes_per_block + self.bus_width_bytes - 1) // self.bus_width_bytes)
 
-        layer_start_addr = self.current_sdram_byte_offset
+        layer_start_addr = self.current_sdram_offset
         weight_blob = bytearray()
 
         print(
@@ -81,7 +81,7 @@ class MPU_microcode_generator:
                 packed_slice = self.pack_1bit_weights(w_slice)
                 weight_blob.extend(packed_slice)
 
-                addr = self.current_sdram_byte_offset
+                addr = self.current_sdram_offset
                 flags = FLAG_CLEAR_ACCUM if blk_idx == 0 else FLAG_NONE
 
                 self.instructions.append(
@@ -93,7 +93,7 @@ class MPU_microcode_generator:
                         flags=flags,
                     )
                 )
-                self.current_sdram_byte_offset += len(packed_slice)
+                self.current_sdram_offset += len(packed_slice)
 
             self.instructions.append(
                 self.pack_instruction(
@@ -113,6 +113,17 @@ class MPU_microcode_generator:
                     flags=FLAG_NONE,
                 )
             )
+
+            self.instructions.append(
+                self.pack_instruction(
+                    opcode=LIGHT,
+                    sdram_addr=0,
+                    burst_beats=0,
+                    dest_addr=0,
+                    flags=FLAG_NONE,
+                )
+            )
+
 
         return layer_start_addr, weight_blob
 
