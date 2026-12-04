@@ -15,6 +15,19 @@ The project explores the complete hardware development process, from numerical r
 ## Contributors
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com"><img src="https://github.com" width="100px;" alt="Lieth-gh"/><br /><sub><b>Lieth-gh</b></sub></a><br /><a href="#infra-Lieth-gh" title="Infrastructure (Hosting, Build-Tools, etc)">🚇</a> <a href="#doc-Lieth-gh" title="Documentation">📖</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com"><img src="https://github.com" width="100px;" alt="anas-lowlevel"/><br /><sub><b>anas-lowlevel</b></sub></a><br /><a href="#infra-anas-lowlevel" title="Infrastructure (Hosting, Build-Tools, etc)">🚇</a> <a href="#test-anas-lowlevel" title="Tests">⚠️</a> <a href="#code-anas-lowlevel" title="Code">💻</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
 
 <!-- ALL-CONTRIBUTORS-LIST:END -->
 
