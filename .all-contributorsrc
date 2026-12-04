@@ -1,4 +1,33 @@
 {
   "projectName": "MPU-Source-Code",
-  "projectOwner": "Khalidiqnaibi"
+  "projectOwner": "Khalidiqnaibi",
+  "files": [
+    "README.md"
+  ],
+  "imageSize": 100,
+  "commit": false,
+  "contributors": [
+    {
+      "login": "Lieth-gh",
+      "name": "Lieth-gh",
+      "avatar_url": "https://githubusercontent.com",
+      "profile": "https://github.com",
+      "contributions": [
+        "infra",
+        "doc"
+      ]
+    },
+    {
+      "login": "anas-lowlevel",
+      "name": "anas-lowlevel",
+      "avatar_url": "https://githubusercontent.com",
+      "profile": "https://github.com",
+      "contributions": [
+        "infra",
+        "test",
+        "code"
+      ]
+    }
+  ],
+  "contributorsPerLine": 7
 }
