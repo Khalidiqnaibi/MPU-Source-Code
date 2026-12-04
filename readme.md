@@ -20,8 +20,8 @@ The project explores the complete hardware development process, from numerical r
 <table>
   <tbody>
     <tr>
-      <td align="center" valign="top" width="14.28%"><a href="https://github.com"><img src="https://avatars.githubusercontent.com/u/184989905?v=4" width="100px;" alt="Lieth-gh"/><br /><sub><b>Lieth-gh</b></sub></a><br /><a href="#infra-Lieth-gh" title="Infrastructure (Hosting, Build-Tools, etc)">🚇</a> <a href="#doc-Lieth-gh" title="Documentation">📖</a></td>
-      <td align="center" valign="top" width="14.28%"><a href="https://github.com"><img src="https://avatars.githubusercontent.com/u/298854046?v=4" width="100px;" alt="anas-lowlevel"/><br /><sub><b>anas-lowlevel</b></sub></a><br /><a href="#infra-anas-lowlevel" title="Infrastructure (Hosting, Build-Tools, etc)">🚇</a> <a href="#test-anas-lowlevel" title="Tests">⚠️</a> <a href="#code-anas-lowlevel" title="Code">💻</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/Lieth-gh"><img src="https://avatars.githubusercontent.com/u/184989905?v=4" width="100px;" alt="Lieth-gh"/><br /><sub><b>Lieth-gh</b></sub></a><br /><a href="#infra-Lieth-gh" title="Infrastructure (Hosting, Build-Tools, etc)">🚇</a> <a href="#doc-Lieth-gh" title="Documentation">📖</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/anas-lowlevel"><img src="https://avatars.githubusercontent.com/u/298854046?v=4" width="100px;" alt="anas-lowlevel"/><br /><sub><b>anas-lowlevel</b></sub></a><br /><a href="#infra-anas-lowlevel" title="Infrastructure (Hosting, Build-Tools, etc)">🚇</a> <a href="#test-anas-lowlevel" title="Tests">⚠️</a> <a href="#code-anas-lowlevel" title="Code">💻</a></td>
     </tr>
   </tbody>
 </table>
