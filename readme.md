@@ -12,6 +12,11 @@ The architecture targets binary-weight matrix-vector operations with signed INT8
 
 The project explores the complete hardware development process, from numerical representation and RTL design to microarchitecture, memory management, host communication, and physical implementation using discrete digital logic.
 
+## Contributors
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
 ## Design Philosophy
 
 - Build from fundamental digital logic.
