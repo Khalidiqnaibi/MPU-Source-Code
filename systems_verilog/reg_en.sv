@@ -1,4 +1,4 @@
-module register
+module register_module
 #(parameter WIDTH = 8)
 (
     input logic [WIDTH-1:0] data_in,
