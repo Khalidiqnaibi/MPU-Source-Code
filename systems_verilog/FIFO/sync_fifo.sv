@@ -18,8 +18,6 @@ logic [COUNT_WIDTH - 1 : 0] count_infifo;
 logic fifo_controller_push,fifo_controller_pop;
 logic [ADDRESS_WIDTH - 1 : 0] read_address, write_address;
 
-
-
 occupancy_counter #(.DEPTH(DEPTH)) counter (
     .clk(clk),
     .reset_n(reset_n),
