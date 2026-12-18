@@ -16,8 +16,8 @@ assign y = {e1[8],e1} - {c[8],c};
 endmodule
 
 module arith_pipeline(
-    input logic [7:0] a,b,
-    input logic [8:0] c,
+    input logic signed [7:0] a,b,
+    input logic signed [8:0] c,
     input logic clk,
     input logic reset,
     input logic valid_in,

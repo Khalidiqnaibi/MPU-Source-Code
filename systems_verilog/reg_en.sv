@@ -9,7 +9,7 @@ module register_module
 );
 
 always_ff @( posedge clk ) begin
-    if(reset) data_out <= `0;
+    if(reset) data_out <= '0;
     else if (enable) data_out <= data_in;
 end
 
